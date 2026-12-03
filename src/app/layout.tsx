@@ -11,6 +11,9 @@ const body = Hind({ subsets: ["latin", "devanagari"], weight: ["400", "500", "60
 export const metadata: Metadata = {
   title: { default: "TableTap", template: "%s | TableTap" },
   description: "Scan the table QR code, order, and pay. No app and no sign-up.",
+  verification: {
+    google: "mK84_upvfQd9LYEh8fSGjPEH9z5dkNa0cfAdEL-MzP4",
+  },
 };
 
 export const viewport: Viewport = { width: "device-width", initialScale: 1, themeColor: "#1F4D3A" };
