@@ -240,7 +240,7 @@ export default function Home() {
       </div>
 
       <p className="text-xs tracking-[5px] text-[#a17c35] font-bold">
-        ANNSETU
+        ANNPATH
       </p>
 
       <h2 className="text-3xl font-bold text-[#17251d] mt-3">
@@ -248,7 +248,7 @@ export default function Home() {
       </h2>
 
       <p className="text-gray-500 mt-3">
-        Thank you for choosing ANNSETU.
+        Thank you for choosing ANNPATH.
         Your delicious journey begins!
       </p>
 
