@@ -57,9 +57,9 @@ export default function Home() {
         <p className="text-[#d6b56d] text-[10px] tracking-[4px]">
           SMART DINING PLATFORM
         </p>
-        <h1 className="text-3xl font-bold tracking-[3px]">
-          ANN<span className="text-[#d6b56d]">SETU</span>
-        </h1>
+       <h1 className="text-3xl font-bold tracking-[3px]">
+       ANN<span className="text-[#d6b56d]">PATH</span>
+       </h1>
         <p className="text-gray-300 text-xs tracking-wide">
           Food. Technology. Connection.
         </p>

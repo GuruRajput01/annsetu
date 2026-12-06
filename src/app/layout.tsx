@@ -9,8 +9,13 @@ const display = Bricolage_Grotesque({ subsets: ["latin"], variable: "--font-disp
 const body = Hind({ subsets: ["latin", "devanagari"], weight: ["400", "500", "600"], variable: "--font-body", display: "swap" });
 
 export const metadata: Metadata = {
-  title: { default: "TableTap", template: "%s | TableTap" },
-  description: "Scan the table QR code, order, and pay. No app and no sign-up.",
+  title: {
+    default: "ANNPATH – Smart Restaurant Management",
+    template: "%s | ANNPATH",
+  },
+  description:
+    "ANNPATH helps restaurants manage digital menus, QR ordering, tables and customer experiences with ease.",
+  applicationName: "ANNPATH",
   verification: {
     google: "mK84_upvfQd9LYEh8fSGjPEH9z5dkNa0cfAdEL-MzP4",
   },
